@@ -1,105 +1,47 @@
-```md
-  ██████╗ ██████╗ ██████╗ ███████╗██╗  ██╗
- ██╔════╝██╔═══██╗██╔══██╗██╔════╝╚██╗██╔╝
- ██║     ██║   ██║██║  ██║█████╗   ╚███╔╝
- ██║     ██║   ██║██║  ██║██╔══╝   ██╔██╗
- ╚██████╗╚██████╔╝██████╔╝███████╗██╔╝ ██╗
-  ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
+# HomePageCCE — 3D Interactive Web Portal
+
+<div align="center">
+
+**Interactive 3D web portal built with React, Three.js, React Three Fiber, Framer Motion, and Tailwind CSS.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-harshpandhe.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://harshpandhe.netlify.app/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Three.js](https://img.shields.io/badge/Three.js-R3F-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![Vite](https://img.shields.io/badge/Vite-4-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+
+</div>
+
+---
+
+## Overview
+
+**HomePageCCE** is an interactive 3D web homepage and showcase portal featuring Three.js / React Three Fiber 3D scenes, vertical timelines, tilt cards, Framer Motion transitions, and EmailJS contact integration.
+
+- **Live Deployment:** [harshpandhe.netlify.app](https://harshpandhe.netlify.app/)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  User["Browser Client"] --> Vite["Vite + React 18 SPA"]
+  Vite --> R3F["React Three Fiber + Three.js 3D Scenes"]
+  Vite --> Motion["Framer Motion + Tailwind UI"]
+  Vite --> Mail["EmailJS Contact Form"]
 ```
 
-# 📝 Codex: A Real-Time Collaborative Code Editor
+## Local Setup
 
-Welcome to **Codex**—the ultimate platform for teams to code together in real time, from anywhere in the world. Whether you’re building a startup MVP, teaching a coding workshop, or hacking away with remote teammates, our editor makes collaboration effortless, productive, and fun\!
+```bash
+npm install
+cp .env.example .env   # fill in EmailJS keys if testing contact form
+npm run dev
+```
 
------
+## License
 
-## 🚀 Key Features
+MIT License — see [LICENSE](./LICENSE).
 
-  - 🌐 **Real-Time Collaboration** Multiple developers can edit the same file simultaneously, with instant syncing and conflict resolution.
+## Contact
 
-  - 🐛 **Collaborative Debugging** Share breakpoints and watch variables together—debug as a team without missing a beat.
-
-  - 👀 **Code Review Tools** Inline comments, suggestions, and version snapshots help you maintain clean, high-quality code.
-
-  - 📚 **Multi-Language Support** From JavaScript and Python to Go and Rust, our editor adapts to your stack out of the box.
-
------
-
-## 🛠️ Tech Stack
-
-This project is powered by a modern and robust tech stack.
-
-  - **Frontend:** React.js, Redux, CSS Modules
-  - **Backend:** Node.js, Express.js
-  - **Real-Time Engine:** Socket.IO
-  - **Database:** MongoDB
-  - **Editor Component:** Monaco Editor
-  - **Deployment:** Vercel / Netlify
-
------
-
-## 🏗️ Project Roadmap
-
-| Phase                 | Activities                                                                           | Timeline           |
-| --------------------- | ------------------------------------------------------------------------------------ | ------------------ |
-| **Planning & Research** | Define objectives · Market research · Feasibility study · Scope & timeline           | Oct 2023           |
-| **Prototyping & Design** | Conceptual designs · Interactive prototypes · UI/UX finalization · Tech architecture | Dec 2023           |
-| **Development & QA** | Back-end APIs · Front-end interface · Testing · Performance tuning                   | Jan 2024           |
-| **Launch & Growth** | Official launch · User onboarding · Marketing campaigns · Community building         | Mar 2024 – Present |
-
------
-
-## 💻 Getting Started
-
-Ready to dive in and get a local copy running? Follow these steps:
-
-1.  **Clone the Repository**
-
-    ```bash
-    git clone git@github.com:harsh-pandhe/HomePageCCE.git
-    cd HomePageCCE
-    ```
-
-2.  **Install Dependencies**
-
-    ```bash
-    npm install
-    ```
-
-3.  **Set Up Environment Variables** Create a `.env` file in the root directory and add your configuration (e.g., database connection strings, API keys).
-
-4.  **Start the Application**
-
-    ```bash
-    npm start
-    ```
------
-
-## 🤝 Contributing
-
-Found a bug or have a killer feature idea? Contributions are welcome and greatly appreciated\!
-
-1.  **Fork** the Project.
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`).
-3.  **Commit** your Changes (`git commit -m 'Add some AmazingFeature'`).
-4.  **Push** to the Branch (`git push origin feature/AmazingFeature`).
-5.  Open a **Pull Request**, and we’ll review it faster than you can say “merge\!”
-
------
-
-## 📜 License
-
-This project is licensed under the **MIT License**. See the [LICENCE](LICENSE) file for more details.
-
------
-
-## 📫 Get in Touch
-
-Have questions, feedback, or just want to say hi? The best way is to open an issue on GitHub.
-
-  - **Project Link:** [https://github.com/harsh-pandhe/HomePageCCE](https://github.com/harsh-pandhe/HomePageCCE)
-  - **Report a Bug:** [Create an Issue](https://github.com/harsh-pandhe/HomePageCCE/issues)
-
------
-
-⚡ **Codex – Code together. Anywhere. Anytime.**
+- **Author:** [Harsh Pandhe](https://github.com/harsh-pandhe) · [harshpandhe.com](https://harshpandhe.com)
+- **Email:** [harshpandhehome@gmail.com](mailto:harshpandhehome@gmail.com)
